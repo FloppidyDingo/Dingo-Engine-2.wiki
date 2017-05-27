@@ -1,1 +1,0 @@
-THese are the basic tuorials
